@@ -1,7 +1,8 @@
 # Bruno como profissional 💻
-
-Estudante de Ciência da computação e Analista de Suporte T.I.
-Foco em transição para o desenvolvimento de software.
+<div>
+Estudante de Ciência da computação e Analista de Suporte T.I.<br>
+Foco em transição para o desenvolvimento de software. 
+</div>
 
 ## Trajetória 🗺️
 
